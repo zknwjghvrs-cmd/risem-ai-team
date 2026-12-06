@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06 · R154 · dD4Bv0MGoNCLF3d30U9-6
+
+- Лёгкий Sentry/GlitchTip-совместимый мониторинг серверных ошибок.
+- Branch protection на бесплатном приватном GitHub невозможен — зафиксировано в MONITORING.md.
+- 1585 тестов — pass.
+
 ## 2026-12-06 · R153 · TIgVybozQCvPDvMbdoUUo
 
 - Embed-виджет `/book?embed=1`: CSP разрешает встраивание, сниппет в настройках онлайн-записи.
