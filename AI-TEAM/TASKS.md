@@ -10,6 +10,8 @@
 
 ## Дальше
 
+- RISEM-MED-001 · pending · ? · справочники аппаратов/препаратов и параметры процедур в карте клиента (ТЗ: `docs/AESTHETIC-PROCEDURE-FIELDS.md`).
+
 - RISEM-HQ-004 · done · DeepSeek · `src/app/api/leads`, `src/app/(app)/hq/leads`, `HqLead` · приём заявок с лендинга.
 - RISEM-HQ-002 · pending · ? · тест создания клиники, счёта и оплаты в HQ.
 - RISEM-HQ-003 · pending · ? · тарифы и лимиты клиник.
@@ -17,6 +19,8 @@
 - RISEM-DOC-001 · pending · ? · инструкция владельцу по HQ.
 
 ## Готово
+
+- RISEM-MED-001 · MVP · DeepSeek · карта лица: зоны, процедуры, дозы/проходы, история в карточке клиента.
 
 - RISEM-LYS-007 · done · DeepSeek · электронные согласия: ссылка, публичная подпись, запись в MedicalConsent.
 

@@ -5,8 +5,8 @@
 ## Прод
 
 - URL: https://lys.159-223-0-137.sslip.io
-- BUILD: LACtnJh2y3jEqP3BmTiYt
-- ROLLBACK: m14AzL1vzG2JbwGxUr824
+- BUILD: 9GwsuW8S0SyaVQEyGck3A
+- ROLLBACK: Kg1zKbORcfBzKNCEXFTQn
 - SERVICE: active
 
 ## Что уже есть
@@ -25,6 +25,7 @@
 - Sentry/GlitchTip-совместимый мониторинг ошибок (по DSN).
 - Цепочка напоминаний о визите.
 - Электронные согласия.
+- Карта лица с зонами процедур.
 
 ## В работе
 
