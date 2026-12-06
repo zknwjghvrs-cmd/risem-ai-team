@@ -18,6 +18,8 @@
 
 ## Готово
 
+- RISEM-LYS-007 · done · DeepSeek · электронные согласия: ссылка, публичная подпись, запись в MedicalConsent.
+
 - RISEM-LYS-006 · done · DeepSeek · конструктор цепочки напоминаний (SMS/Push, часы до визита).
 
 - RISEM-LYS-004 · done · DeepSeek · embed-виджет онлайн-записи.

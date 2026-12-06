@@ -5,8 +5,8 @@
 ## Прод
 
 - URL: https://lys.159-223-0-137.sslip.io
-- BUILD: m14AzL1vzG2JbwGxUr824
-- ROLLBACK: vm3Zd7CC3Wwq_KG9eL-n8
+- BUILD: LACtnJh2y3jEqP3BmTiYt
+- ROLLBACK: m14AzL1vzG2JbwGxUr824
 - SERVICE: active
 
 ## Что уже есть
@@ -24,6 +24,7 @@
 - CI/Dependabot/CodeQL в GitHub.
 - Sentry/GlitchTip-совместимый мониторинг ошибок (по DSN).
 - Цепочка напоминаний о визите.
+- Электронные согласия.
 
 ## В работе
 
