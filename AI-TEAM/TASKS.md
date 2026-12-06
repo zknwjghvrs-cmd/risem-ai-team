@@ -18,6 +18,8 @@
 
 ## Готово
 
+- RISEM-HQ-005 · done · DeepSeek · Kanban клиник, сохранённые виды, timeline активности.
+
 - RISEM-HQ-004 · done · DeepSeek · приём заявок с лендинга в HQ.
 
 - RISEM-LYS-001 · done · DeepSeek · календарь неделя/месяц в стиле RISEM.

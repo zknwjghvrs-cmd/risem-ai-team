@@ -5,8 +5,8 @@
 ## Прод
 
 - URL: https://lys.159-223-0-137.sslip.io
-- BUILD: 2YDZAexdu1CoN69q9eVp0
-- ROLLBACK: 47jhkq1sqNeQRLYtYj6gB
+- BUILD: xkJ05Z7suyJJmwj94cgkW
+- ROLLBACK: rDQSFN3v-CBqd1x04qrGW
 - SERVICE: active
 
 ## Что уже есть
@@ -17,6 +17,7 @@
 - RISEM HQ: `/hq` — клиники, счета, оплаты, функции.
 - LYS заведена в RISEM HQ как первая клиника.
 - Приём заявок с лендинга: `/api/leads` → `/hq/leads`.
+- Kanban клиник `/hq/pipeline`, timeline в карточке клиники.
 
 ## В работе
 
