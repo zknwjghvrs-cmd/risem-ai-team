@@ -18,6 +18,11 @@
 
 ## Готово
 
+- RISEM-HQ-006 · done · DeepSeek · автопродления: счёт за 7 дней, напоминание за 3 дня, просрочка.
+- RISEM-HQ-007 · done · DeepSeek · health score клиник в воронке.
+- RISEM-HQ-008 · done · DeepSeek · read-only AI API для Claude/GPT.
+- RISEM-LANDING-002 · done · DeepSeek · форма лендинга → `/api/leads` + CSP, проверено в браузере.
+
 - RISEM-HQ-005 · done · DeepSeek · Kanban клиник, сохранённые виды, timeline активности.
 
 - RISEM-HQ-004 · done · DeepSeek · приём заявок с лендинга в HQ.

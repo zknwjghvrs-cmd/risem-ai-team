@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-06 · R152 · e_yEJl3EIqDTIl0OsbtxV
+
+- Автопродления: счета и напоминания через cron-тик.
+- Health score клиник в Kanban.
+- Read-only AI API `/api/hq/ai` с токеном на 30 дней.
+- Форма лендинга подключена к CRM, CSP обновлён; браузерная заявка проверена.
+- 1583 теста — pass.
+
 ## 2026-12-06 · R151 · xkJ05Z7suyJJmwj94cgkW
 
 - Kanban клиник: 6 этапов, drag-and-drop, сохранённые виды.
