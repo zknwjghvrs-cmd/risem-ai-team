@@ -1,0 +1,22 @@
+# Задачи
+
+Формат: ID · статус · owner · зона · описание.
+
+## В работе
+
+- RISEM-HQ-001 · in_progress · DeepSeek · `src/app/(app)/hq`, `src/lib/server/services/hq.ts` · внутренняя CRM: клиники, счета, оплаты, функции.
+- RISEM-LANDING-001 · in_progress · Claude · лендинг RISEM.
+- RISEM-PROTO-001 · in_progress · GPT · прототип CRM на chatgpt.site.
+
+## Дальше
+
+- RISEM-HQ-002 · pending · ? · тест создания клиники, счёта и оплаты в HQ.
+- RISEM-HQ-003 · pending · ? · тарифы и лимиты клиник.
+- RISEM-UX-001 · pending · ? · финальная приёмка модальных окон и мобильной версии.
+- RISEM-DOC-001 · pending · ? · инструкция владельцу по HQ.
+
+## Готово
+
+- RISEM-LYS-001 · done · DeepSeek · календарь неделя/месяц в стиле RISEM.
+- RISEM-LYS-002 · done · DeepSeek · склад: исправлена сетка и поиск.
+- RISEM-LYS-003 · done · DeepSeek · оплата визита проверена на тестовой записи.
