@@ -8,6 +8,10 @@
 
 https://github.com/zknwjghvrs-cmd/risem
 
+Публичная копия только с координацией (без кода):
+
+https://github.com/zknwjghvrs-cmd/risem-ai-team
+
 ```bash
 cd ds84-code
 git remote add origin git@github.com:zknwjghvrs-cmd/risem.git
