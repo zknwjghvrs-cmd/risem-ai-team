@@ -5,8 +5,8 @@
 ## Прод
 
 - URL: https://lys.159-223-0-137.sslip.io
-- BUILD: 9GwsuW8S0SyaVQEyGck3A
-- ROLLBACK: Kg1zKbORcfBzKNCEXFTQn
+- BUILD: 7wkKGQSkHi3Unsr-OS3o7
+- ROLLBACK: fBtgUGnEKajYCvzjPKbxq
 - SERVICE: active
 
 ## Что уже есть
