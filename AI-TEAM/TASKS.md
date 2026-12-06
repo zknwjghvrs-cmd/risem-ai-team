@@ -18,6 +18,8 @@
 
 ## Готово
 
+- RISEM-LYS-006 · done · DeepSeek · конструктор цепочки напоминаний (SMS/Push, часы до визита).
+
 - RISEM-LYS-004 · done · DeepSeek · embed-виджет онлайн-записи.
 - RISEM-LYS-005 · done · DeepSeek · единый центр сообщений с фильтрами.
 - RISEM-GH-001 · done · DeepSeek · CI, Dependabot, CodeQL, PR template.
