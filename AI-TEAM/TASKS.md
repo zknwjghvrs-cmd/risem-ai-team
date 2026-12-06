@@ -18,6 +18,10 @@
 
 ## Готово
 
+- RISEM-LYS-004 · done · DeepSeek · embed-виджет онлайн-записи.
+- RISEM-LYS-005 · done · DeepSeek · единый центр сообщений с фильтрами.
+- RISEM-GH-001 · done · DeepSeek · CI, Dependabot, CodeQL, PR template.
+
 - RISEM-HQ-006 · done · DeepSeek · автопродления: счёт за 7 дней, напоминание за 3 дня, просрочка.
 - RISEM-HQ-007 · done · DeepSeek · health score клиник в воронке.
 - RISEM-HQ-008 · done · DeepSeek · read-only AI API для Claude/GPT.

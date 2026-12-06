@@ -5,8 +5,8 @@
 ## Прод
 
 - URL: https://lys.159-223-0-137.sslip.io
-- BUILD: e_yEJl3EIqDTIl0OsbtxV
-- ROLLBACK: xkJ05Z7suyJJmwj94cgkW
+- BUILD: TIgVybozQCvPDvMbdoUUo
+- ROLLBACK: e_yEJl3EIqDTIl0OsbtxV
 - SERVICE: active
 
 ## Что уже есть
@@ -20,6 +20,8 @@
 - Kanban клиник `/hq/pipeline`, timeline в карточке клиники.
 - Автопродления, health score, AI API `/api/hq/ai`.
 - Лендинг подключён к форме заявок.
+- Embed-виджет записи и центр сообщений.
+- CI/Dependabot/CodeQL в GitHub.
 
 ## В работе
 

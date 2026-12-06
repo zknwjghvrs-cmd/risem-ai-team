@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-06 · R153 · TIgVybozQCvPDvMbdoUUo
+
+- Embed-виджет `/book?embed=1`: CSP разрешает встраивание, сниппет в настройках онлайн-записи.
+- Центр сообщений: фильтры по статусам, ссылка из инбокса.
+- GitHub Actions CI, Dependabot, CodeQL, PR template.
+- 1583 теста — pass.
+
 ## 2026-12-06 · R152 · e_yEJl3EIqDTIl0OsbtxV
 
 - Автопродления: счета и напоминания через cron-тик.
