@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-06 · R148 · 47jhkq1sqNeQRLYtYj6gB
+
+- Приём заявок с лендинга в HQ: `POST /api/leads`.
+- Новые таблицы `HqLead`, `HqLeadEvent`, миграция `0094_hq_leads`.
+- UI `/hq/leads`, карточка заявки и преобразование в клинику.
+- 1583 теста — pass.
+
 ## 2026-12-06 · R147 · NsWfFCblFmvp66wnLqqOa
 
 - RISEM HQ: новые таблицы клиник, счетов, оплат и функций.

@@ -10,12 +10,15 @@
 
 ## Дальше
 
+- RISEM-HQ-004 · done · DeepSeek · `src/app/api/leads`, `src/app/(app)/hq/leads`, `HqLead` · приём заявок с лендинга.
 - RISEM-HQ-002 · pending · ? · тест создания клиники, счёта и оплаты в HQ.
 - RISEM-HQ-003 · pending · ? · тарифы и лимиты клиник.
 - RISEM-UX-001 · pending · ? · финальная приёмка модальных окон и мобильной версии.
 - RISEM-DOC-001 · pending · ? · инструкция владельцу по HQ.
 
 ## Готово
+
+- RISEM-HQ-004 · done · DeepSeek · приём заявок с лендинга в HQ.
 
 - RISEM-LYS-001 · done · DeepSeek · календарь неделя/месяц в стиле RISEM.
 - RISEM-LYS-002 · done · DeepSeek · склад: исправлена сетка и поиск.
